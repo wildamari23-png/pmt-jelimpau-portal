@@ -1,0 +1,26 @@
+{
+  "name": "Portal Survei PMT Pangan Lokal — Puskesmas Jelimpau",
+  "short_name": "PMT Jelimpau",
+  "description": "Portal terpadu 4 Google Form Evaluasi Program PMT Berbahan Pangan Lokal (Model CIPP) di UPTD Puskesmas Jelimpau, Kabupaten Sintang.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

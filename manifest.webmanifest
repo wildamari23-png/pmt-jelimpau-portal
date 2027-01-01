@@ -1,8 +1,8 @@
 {
-  "name": "Portal Survei PMT Pangan Lokal — Puskesmas Jelimpau",
+  "name": "Portal Kuesioner PMT — UPTD Puskesmas Jelimpau",
   "short_name": "PMT Jelimpau",
-  "description": "Portal terpadu 4 Google Form Evaluasi Program PMT Berbahan Pangan Lokal (Model CIPP) di UPTD Puskesmas Jelimpau, Kabupaten Sintang.",
-  "start_url": "./index.html",
+  "description": "Portal PWA Android terpadu 4 Google Form Evaluasi Program PMT Pangan Lokal (JELIMPAU).",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
